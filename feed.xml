@@ -4,10 +4,17 @@
     <title>Ableton Live Electronic Music Producers Hub</title>
     <link>https://ableton-live-electronic-music-producers-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Wed, 16 Sep 2026 11:21:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:54:11 GMT</lastBuildDate>
     <atom:link href="https://ableton-live-electronic-music-producers-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-    <item>
+        <item>
+      <title>📅 Today's Fresh Pick: r/edmproduction Electronic Producers (Reddit)</title>
+      <link>https://www.reddit.com/r/edmproduction/</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/ableton-live-electronic-music-producers-hub/#ableton-live-electronic-music-producers-hub-reddit-1-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 08:54:11 GMT</pubDate>
+      <description>Newly verified community added to Ableton Live Electronic Music Producers Hub: Synthesis design, sidechain compression, EQ separation, sub-bass mixdown, and mastering plugins.</description>
+    </item>
+<item>
       <title>Ableton Live Electronic Music Producers Hub Initial Release</title>
       <link>https://ableton-live-electronic-music-producers-hub.vercel.app/</link>
       <pubDate>Wed, 16 Sep 2026 11:21:30 GMT</pubDate>
